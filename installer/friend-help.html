@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="he" dir="rtl"><meta charset="utf-8"><title>הפעלת אוצריא MCP</title>
+<style>body{font:18px/1.65 Arial,sans-serif;max-width:820px;margin:30px auto;padding:0 20px;color:#18263a}section{border:1px solid #d6dfec;border-radius:10px;padding:15px 24px;margin:16px 0}a,h1,h2{color:#20569b}.warn{background:#fff3d0;padding:12px}</style>
+<h1>אוצריא MCP — מדריך קצר</h1>
+<section><h2>1. הפעלה</h2>
+<ol><li>ודאו שאוצריא מותקן במחשב Windows.</li>
+<li>לחצו פעמיים על קובץ ההתקנה האישי שקיבלתם.</li>
+<li>בחרו אם להפעיל אוטומטית בכניסה ל־Windows. לאישור הקלידו YES.</li>
+<li>העתיקו מהחלון את כתובת החיבור האישית. השאירו את החלון פתוח.</li></ol>
+<p class="warn">הכתובת כוללת מפתח אישי. הדביקו אותה רק בהגדרות החיבור שלכם. שמרו גם את קובץ ההתקנה בסוד.</p></section>
+<section><h2>2. Claude</h2>
+<ol><li>פתחו <a href="https://claude.ai/settings/connectors" target="_blank">Claude Connectors</a>.</li>
+<li>בחרו Add custom connector והדביקו את הכתובת האישית.</li>
+<li>בחרו ללא אימות נוסף אם האפשרות זמינה, ולחצו Add או Connect.</li>
+<li>הפעילו את החיבור בשיחה ובקשו חיפוש באוצריא.</li></ol>
+<p><a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp" target="_blank">הוראות Claude הרשמיות</a></p></section>
+<section><h2>3. ChatGPT</h2>
+<ol><li>פתחו <a href="https://chatgpt.com/plugins" target="_blank">ChatGPT Plugins</a> בדפדפן.</li>
+<li>בחרו + ואז Add custom MCP server, אם זמין בחשבונכם.</li>
+<li>הקלידו Otzaria MCP והדביקו את הכתובת האישית.</li>
+<li>בחרו No auth אם מוצע. הכתובת האישית מכילה את מפתח הגישה.</li>
+<li>קראו את אזהרת החיבור ובחרו Create as a plugin אם אתם מאשרים.</li>
+<li>התקינו ובחרו את החיבור בשיחה.</li></ol>
+<p>הזמינות תלויה בתוכנית ובהרשאות החשבון. <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt" target="_blank">הוראות ChatGPT הרשמיות</a></p></section>
+<section><h2>אפשר לקבל עזרה מהצ׳אט</h2>
+<p>בקשו מהצ׳אט להדריך אתכם בהוספת custom MCP connector. אל תדביקו את הכתובת הסודית בשיחה רגילה. הדביקו אותה בשדה ההגדרות בלבד.</p></section>
+<section><h2>מדריך כרום אופציונלי</h2>
+<p>פתחו chrome://extensions בפרופיל הרצוי, הפעילו Developer mode ובחרו Load unpacked. בחרו את התיקייה guide בתוך %LOCALAPPDATA%\OtzariaMCP-Friend. רעננו את אתר Claude או ChatGPT לקבלת הנחיות.</p></section>
+<section><h2>תקלות והסרה</h2>
+<p>אם החיבור נכשל, בדקו שאוצריא מותקן, שהחלון פועל ושהאינטרנט מאפשר חיבור למנהרת Cloudflare. בנטפרי ייתכן שתידרש פנייה לתמיכה.</p>
+<p>להסרה סגרו את חלון ההפעלה. מחקו את קיצור Otzaria MCP מתוך shell:startup אם יצרתם אותו. מחקו את התיקייה OtzariaMCP-Friend מתוך LocalAppData ובקשו ממנהל ההתקנה לבטל את הרשאת המנהרה.</p></section>
+</html>

@@ -1,0 +1,29 @@
+[package]
+name = "otzaria-mcp-server"
+version = "0.2.0"
+edition = "2021"
+description = "Read-only Rust MCP & REST server for Otzaria (seforim.db Schema 7 + zstd_dict + Tantivy 0.26 Schema 10/11/12)"
+
+[dependencies]
+anyhow = "1.0"
+axum = "0.7"
+dotenvy = "0.15"
+futures-util = "0.3"
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+subtle = "2.6"
+tantivy = { version = "0.26", features = ["zstd-compression"] }
+tokio = { version = "1.40", features = ["full"] }
+tokio-stream = { version = "0.1", features = ["sync"] }
+tower-http = { version = "0.5", features = ["cors"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1.10", features = ["v4"] }
+walkdir = "2.5"
+zstd = "0.13"
+
+[profile.release]
+opt-level = 3
+lto = false
+strip = true

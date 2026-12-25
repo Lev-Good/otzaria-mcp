@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="he" dir="rtl"><meta charset="utf-8">
+<title>הפעלת אוצריא MCP</title>
+<style>body{font:18px/1.65 Arial,sans-serif;max-width:850px;margin:32px auto;padding:0 20px;color:#172033;background:#f8fafc}section{background:white;border:1px solid #dce3ed;padding:18px 25px;margin:16px 0;border-radius:12px}a{color:#1757a6}code{direction:ltr;unicode-bidi:embed;background:#eef2f7;padding:2px 5px}h1,h2{color:#194882}.warn{background:#fff4d6;padding:12px;border-radius:8px}</style>
+<h1>הפעלת אוצריא MCP</h1>
+<p>נדרש אוצריא מותקן במחשב Windows וחשבון Cloudflare. ההגדרה הראשונית דורשת אישור בחשבון שלכם.</p>
+<section><h2>אפשר להיעזר ב־AI בהגדרת Cloudflare</h2>
+<p>פתחו <a href="https://chatgpt.com/plugins/cloudflare" target="_blank">Cloudflare ב־ChatGPT</a> או הוסיפו ב־Claude חיבור מותאם בכתובת <code>https://mcp.cloudflare.com/mcp</code>. התחברו לחשבון Cloudflare ואשרו את ההרשאות הנחוצות בלבד.</p>
+<p>בקשו מהצ׳אט את ההדרכה הבאה</p>
+<blockquote>עזור לי להכין חשבון Cloudflare למתקין Otzaria MCP. בדוק אם Workers וכתובת workers.dev זמינים בחשבון שלי. הדריך אותי לפתוח API Token עם הרשאת יצירה ופריסה של Workers בחשבון שלי בלבד. אל תבקש שאדביק טוקנים בצ׳אט. המתקין ייצור את ה־Worker בעצמו.</blockquote>
+<p>הצ׳אט יכול לבדוק משאבים דרך החיבור המורשה. את טוקן ה־API יש להזין בחלון המתקין. אם התוסף אינו זמין, המשיכו לפי השלבים הבאים.</p>
+</section>
+<section><h2>1. חשבון Cloudflare</h2>
+<ol>
+<li>פתחו <a href="https://dash.cloudflare.com/sign-up" target="_blank">הרשמה ל־Cloudflare</a> והיכנסו לחשבון.</li>
+<li>פתחו <a href="https://dash.cloudflare.com/" target="_blank">לוח הבקרה</a>. בחרו Workers &amp; Pages והגדירו כתובת workers.dev אם תתבקשו.</li>
+<li>חזרו לדף החשבון והעתיקו את Account ID שמופיע בפרטי החשבון. הדביקו בחלון המתקין.</li>
+<li>פתחו <a href="https://dash.cloudflare.com/profile/api-tokens" target="_blank">API Tokens</a>. בחרו Create Token ואז Custom token.</li>
+<li>בחרו הרשאת Account → Workers Scripts → Edit לחשבון שלכם בלבד. אם הממשק מציג Workers Admin או Editor, בחרו הרשאה המאפשרת יצירת Worker ופריסתו.</li>
+<li>בחרו Continue to summary ואז Create Token. העתיקו את הטוקן והדביקו בחלון המתקין. הוא נשמר מוצפן עבור משתמש Windows הנוכחי.</li>
+</ol>
+<p class="warn">טוקן Cloudflare מאפשר פריסה בחשבון. שמרו אותו בסוד. אין להדביק אותו בצ׳אט.</p>
+</section>
+<section><h2>2. הפעלה</h2>
+<p>אשרו הפעלה אוטומטית אם תרצו שהשרת יפעל בכניסה ל־Windows. המתינו להודעת כתובת MCP קבועה. השאירו את חלון ההפעלה פתוח. להפעלה נוספת פתחו את <code>%LOCALAPPDATA%\OtzariaMCP\OtzariaSetup.exe</code>.</p>
+<p>הכתובת הסודית שמוצגת בחלון כוללת מפתח גישה. השתמשו בה רק בהגדרות החיבור שלכם.</p>
+</section>
+<section><h2>3. Claude</h2>
+<ol><li>פתחו <a href="https://claude.ai/settings/connectors" target="_blank">Connectors</a>.</li>
+<li>בחרו Add custom connector והדביקו את כתובת MCP הסודית מהחלון.</li>
+<li>בחרו ללא אימות נוסף אם מוצע. לחצו Add או Connect והפעילו את החיבור בשיחה.</li></ol>
+<p><a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">הוראות Claude הרשמיות</a></p></section>
+<section><h2>4. ChatGPT</h2>
+<ol><li>פתחו <a href="https://chatgpt.com/plugins" target="_blank">Plugins</a> בדפדפן.</li>
+<li>בחרו + ואז Add custom MCP server, אם זמין בחשבונכם.</li>
+<li>הקלידו Otzaria MCP והדביקו את כתובת MCP הסודית בשדה Server URL.</li>
+<li>בחרו No auth אם מוצע, קראו את אזהרת הסיכון ואשרו רק אם אתם סומכים על החיבור. בחרו Create as a plugin.</li>
+<li>התקינו את החיבור ובחרו אותו בשיחה. נסו לבקש חיפוש באוצריא.</li></ol>
+<p>האפשרות תלויה בתוכנית ובהרשאות החשבון. <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt" target="_blank">הוראות ChatGPT הרשמיות</a></p></section>
+<section><h2>5. מדריך אופציונלי בכרום</h2>
+<ol><li>פתחו <code>chrome://extensions</code> בפרופיל הרצוי.</li>
+<li>הפעילו Developer mode ובחרו Load unpacked.</li>
+<li>בחרו את התיקייה <code>%LOCALAPPDATA%\OtzariaMCP\guide</code>.</li>
+<li>רעננו את דפי Claude, ChatGPT או Cloudflare. יופיע חלון הנחיות מקומי.</li></ol>
+<p>התוסף מציג הנחיות כלליות לפי האתר. הוא אינו לוחץ עבורכם ואינו קורא שדות. <a href="https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world" target="_blank">הוראות Chrome</a></p></section>
+<section><h2>תקלות והסרה</h2>
+<p>אם המנהרה לא מתחברת, בדקו את החיבור ואת הרשאות Cloudflare. המנהרה דורשת תקשורת יוצאת בפורט 7844. באתרוג או בנטפרי ייתכן צורך באישור הספק. יומני מנהרה נמצאים בתיקיית OtzariaMCP תחת LocalAppData.</p>
+<p>להסרה, סגרו את חלון ההפעלה, מחקו את קיצור Otzaria MCP מתיקיית Startup (פתחו <code>shell:startup</code>), מחקו את ה־Worker שיצרתם בלוח Cloudflare ובטלו את טוקן ה־API. לאחר מכן אפשר למחוק את תיקיית OtzariaMCP תחת LocalAppData.</p></section>
+</html>

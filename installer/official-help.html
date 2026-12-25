@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="he" dir="rtl"><meta charset="utf-8"><title>אוצריא MCP</title>
+<style>body{font:18px/1.65 Arial,sans-serif;max-width:820px;margin:30px auto;padding:0 20px;color:#18263a}section{border:1px solid #d6dfec;border-radius:10px;padding:15px 24px;margin:16px 0}a,h1,h2{color:#20569b}.warn{background:#fff3d0;padding:12px}</style>
+<h1>אוצריא MCP</h1>
+<section><h2>הפעלה ראשונה</h2><ol>
+<li>ודאו שאוצריא מותקן והאינדקס שלו זמין במחשב.</li>
+<li>לחצו פעמיים על המתקין והזינו את קוד ההפעלה האישי שקיבלתם.</li>
+<li>לחצו הפעל. אפשר לסמן הפעלה אוטומטית בכניסה ל־Windows.</li>
+<li>כשהחלון מציג מחובר, לחצו העתק כתובת. הכתובת אישית וסודית.</li>
+</ol><p>לחיצה על X מסתירה את החלון ליד השעון ומשאירה את החיבור פעיל. לעצירה מלאה לחצו על הסמל ליד השעון ובחרו יציאה ועצירת החיבור.</p></section>
+<section><h2>Cloudflare אישי</h2>
+<p>אפשר להשתמש בקוד שקיבלתם ממנהל המערכת, או להקים חיבור בחשבון Cloudflare שלכם. המסלול האישי יוצר Worker, מנהרה ושירות Workers VPC. השירות נמצא בבטא.</p>
+<h3>ללא דומיין</h3><ol>
+<li>פתחו חשבון ב־<a href="https://dash.cloudflare.com/">Cloudflare</a>. תחת Workers &amp; Pages הגדירו את תת־הדומיין של החשבון ב־workers.dev. אם טרם הוגדר, התחילו יצירת Worker ובחרו שם לחשבון.</li>
+<li>העתיקו את Account ID מלוח החשבון. פתחו את <a href="https://dash.cloudflare.com/profile/api-tokens">דף API Tokens</a> ובחרו Create Token ואז Create Custom Token.</li>
+<li>בחרו הרשאות לחשבון שלכם בלבד, Workers Scripts Write או Workers Admin, Cloudflare Tunnel Write ו־Connectivity Directory Admin. שמות ההרשאות עשויים להשתנות. השלימו יצירת אסימון והעתיקו אותו כשהוא מוצג.</li>
+<li>במתקין לחצו הגדרת Cloudflare אישי. הדביקו Account ID ואסימון API. השאירו שם מארח ו־Zone ID ריקים. לחצו צור חיבור בחשבון שלי.</li>
+<li>המתינו לחיבור והעתיקו את הכתובת שמסתיימת ב־workers.dev לפני חלק המפתח האישי.</li>
+</ol>
+<h3>עם דומיין קיים</h3><ol>
+<li>ודאו שהדומיין נוסף לאותו חשבון Cloudflare ושה־zone פעיל. בחרו שם מארח פנוי, למשל otzaria.example.com. אין למחוק רשומות DNS קיימות לצורך ההגדרה.</li>
+<li>בפרטי הדומיין ב־Cloudflare העתיקו Zone ID. הגדירו גם workers.dev וצרו אסימון עם ההרשאות שלעיל.</li>
+<li>בחלון Cloudflare אישי הזינו Account ID, אסימון, שם מארח מלא ו־Zone ID. המתקין יבקש לשייך את השם ל־Worker החדש. השאירו את השדות האחרונים ריקים אם תרצו workers.dev.</li>
+</ol>
+<p class="warn">אסימון ה־API מאפשר ניהול משאבים. הזינו אותו רק בחלון המקומי של המתקין. הוא אינו נשמר על ידי המתקין. לאחר הצלחה אפשר לבטל אותו ב־Cloudflare. המנהרה וה־Worker נשארים פעילים עד שתסירו אותם. במקרה כשל בדקו משאבים שנוצרו בלוח Cloudflare לפני ניסיון חוזר.</p>
+<p><a href="https://developers.cloudflare.com/workers/configuration/routing/workers-dev/">הגדרת workers.dev</a> · <a href="https://developers.cloudflare.com/fundamentals/api/get-started/create-token/">יצירת אסימון</a> · <a href="https://developers.cloudflare.com/workers-vpc/get-started/">Workers VPC</a> · <a href="https://developers.cloudflare.com/workers/configuration/routing/custom-domains/">דומיין אישי</a></p>
+</section>
+<section><h2>שדרוג מהגרסה הקודמת</h2><ol>
+<li>לחצו על סמל אוצריא ליד השעון ובחרו יציאה ועצירת החיבור.</li>
+<li>הפעילו את המתקין החדש. פרטי ההפעלה השמורים אמורים להישמר באותו חשבון Windows.</li>
+<li>המתינו לחיבור. השתמשו בכתובת האישית הקיימת בהגדרות הצ׳אט.</li>
+</ol></section>
+<section><h2>Claude</h2><ol>
+<li>פתחו <a href="https://claude.ai/settings/connectors">הגדרות המחברים</a>.</li>
+<li>בחרו הוספת מחבר מותאם והדביקו את הכתובת האישית. בחרו ללא אימות נוסף אם מוצע.</li>
+<li>שמרו והפעילו את המחבר בשיחה. בקשו לחפש מקור באוצריא.</li>
+</ol><a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">מדריך Claude הרשמי</a></section>
+<section><h2>ChatGPT</h2>
+<p>האפשרות תלויה בתוכנית ובהרשאות החשבון.</p><ol>
+<li>פתחו <a href="https://chatgpt.com/plugins">ChatGPT Plugins</a> בדפדפן.</li>
+<li>בחרו הוספת שרת MCP מותאם אם האפשרות זמינה. הזינו שם וכתובת אישית.</li>
+<li>בחרו No auth אם מוצע, קראו את אזהרת החיבור והשלימו את היצירה אם אתם מאשרים.</li>
+<li>הפעילו את המחבר בשיחה.</li></ol>
+<a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">מדריך OpenAI הרשמי</a></section>
+<p class="warn">שמרו את הקוד והכתובת בסוד. אם החיבור נכשל, ודאו שהמחשב מחובר לאינטרנט ושאוצריא MCP פועל ליד השעון.</p>
+</html>

@@ -1,0 +1,11 @@
+dist/
+target/
+kit/
+certs/
+.env
+.env.*
+tokens.txt
+*.dpapi
+*.log
+*.zip
+*.exe

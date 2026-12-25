@@ -1,0 +1,13 @@
+$ErrorActionPreference = "Continue"
+$mingw = "C:\otzaria-mcp\toolchain\mingw64\bin"
+$rustbin = "C:\Users\משתמש\.rustup\toolchains\stable-x86_64-pc-windows-gnu\bin"
+$env:PATH = "$mingw;$rustbin;$env:PATH"
+$env:CC = "$mingw\gcc.exe"
+$env:AR = "$mingw\ar.exe"
+$env:CARGO_TARGET_X86_64_PC_WINDOWS_GNU_LINKER = "$mingw\gcc.exe"
+$env:RUSTC = "$rustbin\rustc.exe"
+$env:CARGO_HTTP_CAINFO = "C:\otzaria-mcp\certs\ca-bundle.pem"
+$env:SSL_CERT_FILE = "C:\otzaria-mcp\certs\ca-bundle.pem"
+$env:CARGO_HTTP_CHECK_REVOKE = "false"
+Set-Location "C:\otzaria-mcp"
+& "$rustbin\cargo.exe" build --release

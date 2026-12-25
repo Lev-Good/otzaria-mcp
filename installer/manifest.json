@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "מדריך אוצריא MCP",
+  "version": "1.0.0",
+  "description": "הנחיות מקומיות להגדרת Cloudflare וחיבור אוצריא לצ׳אט.",
+  "content_scripts": [{
+    "matches": ["https://claude.ai/*", "https://chatgpt.com/*", "https://dash.cloudflare.com/*"],
+    "js": ["guide.js"],
+    "run_at": "document_idle"
+  }]
+}

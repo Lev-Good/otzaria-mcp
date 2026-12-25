@@ -1,0 +1,6 @@
+@echo off
+chcp 65001 >nul
+title Otzaria MCP - Server & Tunnel
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0scripts\start-all.ps1"
+echo.
+pause
